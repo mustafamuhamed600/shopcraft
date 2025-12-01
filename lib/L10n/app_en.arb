@@ -1,0 +1,69 @@
+{
+  "@@locale": "en",
+  "ourProducts": "Our Products",
+  "featuredProducts": "Featured Products",
+  "shopOurCollection": "Shop Our Collection",
+  "hotOffers": "Hot Offers",
+  "itemAddedToCart": "Item added to the cart",
+  
+  "premiumLaptopCollection": "Premium Laptop Collection",
+  "professionalWorkspace": "Professional Workspace",
+  "ambientLighting": "Ambient Lighting",
+  
+  "macbookPro": "MacBook Pro 16\"",
+  "wirelessHeadphones": "Wireless Headphones",
+  "smartWatch": "Smart Watch",
+  "designerBackpack": "Designer Backpack",
+  "premiumKeyboard": "Premium Keyboard",
+  "wirelessMouse": "Wireless Mouse",
+  
+  "offer1Title": "50% Off Electronics",
+  "offer1Description": "Limited time offer on all tech gadgets",
+  "offer1Badge": "50% OFF",
+  
+  "offer2Title": "Free Shipping Weekend",
+  "offer2Description": "No delivery charges on orders above $50",
+  "offer2Badge": "FREE SHIP",
+  
+  "offer3Title": "Buy 2 Get 1 Free",
+  "offer3Description": "On selected accessories and peripherals",
+  "offer3Badge": "B2G1",
+  
+  "offer4Title": "Student Discount",
+  "offer4Description": "Extra 20% off with valid student ID",
+  "offer4Badge": "20% OFF",
+  
+  "offer5Title": "Bundle Deals",
+  "offer5Description": "Save more when you buy complete setups",
+  "offer5Badge": "BUNDLE",
+  
+  "welcomeBack": "Welcome Back",
+  "signInToShopCraft": "Sign in to ShopCraft",
+  "email": "Email",
+  "enterYourEmail": "Enter your email",
+  "password": "Password",
+  "enterYourPassword": "Enter your password",
+  "signIn": "Sign In",
+  "success": "Success",
+  "accountSignInSuccessfully": "Account sign-in successfully",
+  "close": "Close",
+  
+  "pleaseEnterYourEmail": "Please enter your email",
+  "emailMustInclude": "Email must include @",
+  "pleaseEnterYourPassword": "Please enter your password",
+  "passwordMustBeAtLeast6": "Password must be at least 6 characters",
+  
+  "createAccount": "Create Account",
+  "joinShopCraftToday": "Join ShopCraft today",
+  "fullName": "Full Name",
+  "enterYourFullName": "Enter your full name",
+  "confirmPassword": "Confirm Password",
+  "confirmYourPassword": "Confirm your password",
+  "accountCreatedSuccessfully": "Account created successfully",
+  
+  "pleaseEnterYourFullName": "Please enter your full name",
+  "firstLetterMustBeUppercase": "First letter must be uppercase",
+  "pleaseEnterAPassword": "Please enter a password",
+  "pleaseConfirmYourPassword": "Please confirm your password",
+  "passwordsMustMatch": "Passwords must match"
+}

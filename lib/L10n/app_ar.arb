@@ -1,0 +1,69 @@
+{
+  "@@locale": "ar",
+  "ourProducts": "منتجاتنا",
+  "featuredProducts": "المنتجات المميزة",
+  "shopOurCollection": "تسوق مجموعتنا",
+  "hotOffers": "العروض الساخنة",
+  "itemAddedToCart": "تم إضافة المنتج إلى السلة",
+  
+  "premiumLaptopCollection": "مجموعة اللابتوبات المميزة",
+  "professionalWorkspace": "مساحة عمل احترافية",
+  "ambientLighting": "إضاءة محيطية",
+  
+  "macbookPro": "ماك بوك برو 16 بوصة",
+  "wirelessHeadphones": "سماعات لاسلكية",
+  "smartWatch": "ساعة ذكية",
+  "designerBackpack": "حقيبة ظهر مصممة",
+  "premiumKeyboard": "لوحة مفاتيح مميزة",
+  "wirelessMouse": "ماوس لاسلكي",
+  
+  "offer1Title": "خصم 50% على الإلكترونيات",
+  "offer1Description": "عرض لفترة محدودة على جميع الأجهزة التقنية",
+  "offer1Badge": "خصم 50%",
+  
+  "offer2Title": "شحن مجاني في نهاية الأسبوع",
+  "offer2Description": "بدون رسوم توصيل على الطلبات فوق 50 دولار",
+  "offer2Badge": "شحن مجاني",
+  
+  "offer3Title": "اشتري 2 واحصل على 1 مجاناً",
+  "offer3Description": "على الإكسسوارات والملحقات المختارة",
+  "offer3Badge": "اشتري 2 احصل على 1",
+  
+  "offer4Title": "خصم الطلاب",
+  "offer4Description": "خصم إضافي 20% مع بطاقة طالب صالحة",
+  "offer4Badge": "خصم 20%",
+  
+  "offer5Title": "عروض الحزم",
+  "offer5Description": "وفر أكثر عند شراء الأجهزة الكاملة",
+  "offer5Badge": "حزمة",
+  
+  "welcomeBack": "مرحباً بعودتك",
+  "signInToShopCraft": "تسجيل الدخول إلى ShopCraft",
+  "email": "البريد الإلكتروني",
+  "enterYourEmail": "أدخل بريدك الإلكتروني",
+  "password": "كلمة المرور",
+  "enterYourPassword": "أدخل كلمة المرور",
+  "signIn": "تسجيل الدخول",
+  "success": "نجح",
+  "accountSignInSuccessfully": "تم تسجيل الدخول بنجاح",
+  "close": "إغلاق",
+  
+  "pleaseEnterYourEmail": "الرجاء إدخال بريدك الإلكتروني",
+  "emailMustInclude": "يجب أن يحتوي البريد الإلكتروني على @",
+  "pleaseEnterYourPassword": "الرجاء إدخال كلمة المرور",
+  "passwordMustBeAtLeast6": "يجب أن تكون كلمة المرور 6 أحرف على الأقل",
+  
+  "createAccount": "إنشاء حساب",
+  "joinShopCraftToday": "انضم إلى ShopCraft اليوم",
+  "fullName": "الاسم الكامل",
+  "enterYourFullName": "أدخل اسمك الكامل",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "confirmYourPassword": "أكد كلمة المرور",
+  "accountCreatedSuccessfully": "تم إنشاء الحساب بنجاح",
+  
+  "pleaseEnterYourFullName": "الرجاء إدخال اسمك الكامل",
+  "firstLetterMustBeUppercase": "يجب أن يكون الحرف الأول كبيراً",
+  "pleaseEnterAPassword": "الرجاء إدخال كلمة المرور",
+  "pleaseConfirmYourPassword": "الرجاء تأكيد كلمة المرور",
+  "passwordsMustMatch": "يجب أن تتطابق كلمات المرور"
+}
